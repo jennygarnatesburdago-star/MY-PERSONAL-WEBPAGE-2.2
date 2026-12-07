@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: white;
+        }
+
+        nav {
+            background-color: #ddd;
+            padding: 10px;
+        }
+
+        nav a {
+            color: blue;
+            margin-right: 5px;
+        }
+
+        main {
+            padding: 10px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            margin-top: 5px;
+        }
+
+        textarea {
+            width: 200px;
+            height: 70px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px;
+            cursor: pointer;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        footer {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a class="nav-link" href="index.html">Home</a> |
+    <a class="nav-link" href="about.html">About Me</a> |
+    <a class="nav-link" href="hobbies.html">Hobbies</a> |
+    <a class="nav-link" href="favorites.html">Favorites</a> |
+    <a class="nav-link" href="goals.html">Goals</a> |
+    <a class="nav-link" href="contact.html">Contact Me</a>
+</nav>
+
+<main>
+
+    <h1>Contact Me!</h1>
+
+    <p>You can use the contact form below to send me a message.</p>
+
+    <form id="contactForm">
+
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label>Gender:</label>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <label>Interests:</label>
+
+        <input type="checkbox" name="interest" value="Sports"> Sports
+        <input type="checkbox" name="interest" value="Music"> Music
+        <input type="checkbox" name="interest" value="Travel"> Travel
+        <input type="checkbox" name="interest" value="Reading"> Reading
+        <input type="checkbox" name="interest" value="Gaming"> Gaming
+        <input type="checkbox" name="interest" value="Other"> Other
+
+        <label for="strand">Strand:</label>
+
+        <select id="strand" name="strand">
+            <option value="">Select a strand</option>
+            <option value="STEM">STEM</option>
+            <option value="ABM">ABM</option>
+            <option value="ICT">ICT</option>
+            <option value="HUMSS">HUMSS</option>
+            <option value="GAS">GAS</option>
+        </select>
+
+        <label for="purpose">Purpose of Message:</label>
+
+        <select id="purpose" name="purpose">
+            <option value="">-- Select Purpose --</option>
+            <option value="Question">Question</option>
+            <option value="Feedback">Feedback</option>
+            <option value="Suggestion">Suggestion</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <p>
+            <input type="checkbox" id="updates" name="updates">
+            I would like to receive updates.
+        </p>
+
+        <label>Preferred way to contact you:</label>
+
+        <input type="radio" name="contact" value="Email"> Email
+        <input type="radio" name="contact" value="Phone"> Phone
+
+        <br>
+
+        <button type="submit">Send Message</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+    <p id="contactStatus"></p>
+
+    <hr>
+
+    <h2>How would you rate my website?</h2>
+
+    <div class="rating">
+        <span>Your Rating:</span>
+
+        <input type="range" id="rating"
+               min="0" max="100" value="50">
+
+        <span id="ratingValue">50% ❤️</span>
+    </div>
+
+    <hr>
+
+    <footer>
+        Thank you for visiting my contact page. Take care!
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
